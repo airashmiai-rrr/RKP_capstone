@@ -1,0 +1,9 @@
+An LLM might hallucinate facts, such as:
+
+1. **Inaccurate Data**: Falsely attributing statistics or events to sources or dates.
+2. **Fictional Characters**: Creating characters or events that don’t exist in reality.
+3. **Misunderstood Contexts**: Misinterpreting the context of a question, leading to irrelevant answers.
+4. **Non-Existing Studies**: Referencing imagined research papers or studies.
+5. **Inconsistent Information**: Providing conflicting information within the same conversation.
+
+These hallucinations arise from the model generating responses based on patterns in training data rather than verified facts.
